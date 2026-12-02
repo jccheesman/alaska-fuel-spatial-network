@@ -2,6 +2,9 @@
 
 [![CI](https://github.com/jccheesman/alaska-fuel-spatial-network/actions/workflows/ci.yml/badge.svg)](https://github.com/jccheesman/alaska-fuel-spatial-network/actions/workflows/ci.yml)
 
+*Julia Cheesman, Diego Arias-Arana, Shouyong Peng, Erin Trochim*
+*University of Alaska Fairbanks*
+
 Companion code and data for the Data-in-Brief spatial-network paper: how much it
 costs, per gallon and per month, to move bulk fuel along every edge of Alaska's
 multimodal transport network (road + barge + air + seasonal ice road).
