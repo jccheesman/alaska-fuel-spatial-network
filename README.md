@@ -172,6 +172,9 @@ step. The `align-to-ak-stack` skill snaps any new raster onto the reference grid
 - `docs/INVENTORY_QC_PLAN.md` — the facility-inventory QC plan + numbered owner decisions; the
   `ingest-`/`record-`/`validate-facility-inventory` skills run the chain, and `docs/data_audit/`
   archives the 2026-10 investigation that produced the decisions
+- `docs/BARGE_ACCESS.md` — barge access: the one waterway geometry, the marine/river water
+  label, the hand-drawn barge lines and their pre-build check, the access and passability
+  reports, and the shared geo-check primitives
 - `docs/TEST_LOG.md` — the verified end-to-end friction → weighting → costing run
 - `CLAUDE.md` — the lab notebook: one row per numbered script, with findings
 - `docs/DATA_DICTIONARY.md` — field meanings and units for the handoff, the DuckDB tables and
