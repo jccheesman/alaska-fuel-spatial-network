@@ -1,4 +1,4 @@
-# Barge access: the nearshore procedure, its QA, and the shared geo checks
+# Barge access: the nearshore procedure, its QA, and the shared geospatial checks
 
 A hub whose facilities are barge-served must be reachable by barge in summer — and
 until 2026-11 nothing checked that (a village whose road reaches its airport passed
