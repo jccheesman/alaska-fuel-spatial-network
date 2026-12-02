@@ -12,9 +12,9 @@ network build. Each is described below:
 
 | Step | Workflow | What it does | Key output |
 |---|---|---|---|
-| (0) | `workflows/00_inventory_qc/` | QC a raw AEA/DCRA bulk-fuel inventory release into the published clean facility table that act (b) reads — apply owner-approved corrections, normalise community keys, run detectors + boundary check, build the review queue, publish | `outputs/00_inventory_qc/<release>/facilities_clean.csv` |
+| (0) | `workflows/00_inventory_qc/` | QC on raw Alaska Energy Authority (AEA) bulk-fuel inventory data into the published clean facility table that step (b) reads. — Applies owner-approved corrections, normalizes community keys, run detectors + boundary check, builds the review queue for user review, publish | `outputs/00_inventory_qc/<release>/facilities_clean.csv` |
 | (a) | `workflows/01_friction_build/` | Build monthly environmental friction surfaces for Alaska (terrain, land cover, permafrost, sea/river ice) on the canonical 150 m EPSG:3338 grid | `outputs/01_friction_build/friction_stack/` (14 TIFs) |
-| (b) | `workflows/02_network_build/` | Build the connected multimodal network from the facility inventory (act 0's published clean table) + connectivity layers with the region-agnostic `mmnet` engine (`profile.yaml` holds every region-specific choice) | `final_network/network_joined_{nodes,edges}.zip` |
+| (b) | `workflows/02_network_build/` | Build the connected multimodal network from the facility inventory (act 0's published clean table) + connectivity layers with the region-agnostic `mmnet` engine (`profile.yaml` holds every region-specific choice) | `final_network/network_joined_{nodes, edges}.zip` |
 | (c) | `workflows/03_multimodal_join/` | Sample friction along every edge, join $-rates, assemble the weighted graph | `edge_month_weights`, `edge_costs` in DuckDB |
 | (d) | `workflows/04_duckdb_export/` | Validate and document the deliverable | `outputs/fuel_network.duckdb` (4 tables) |
 
@@ -24,7 +24,11 @@ and the `friction_surface` builders/config/costs). The friction surface encodes
 `source_scripts/friction_surface/friction_costs.py` — that separation is enforced
 throughout.
 
-## Barge access: the nearshore procedure, its QA, and the shared geo checks
+Most of the datasets used are open-source and linked in this repository. Our final network, as well as some intermediate data products, can be found on Zenodo linked below.
+Paper Link: TBD
+Zenodo Link: TBD
+
+## Barge access: the nearshore procedure, its QA, and the shared geospatial checks
 
 A hub whose facilities are barge-served must be reachable by barge in summer — and
 until 2026-11 nothing checked that (a village whose road reaches its airport passed
